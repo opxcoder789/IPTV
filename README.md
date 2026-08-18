@@ -2,7 +2,7 @@
 
 IPTV is the world's most comprehensive, community-driven database of publicly available IPTV channels. This project aggregates thousands of free-to-air streams from across the globe, organizing them into easy-to-use M3U playlists that can be loaded into any compatible media player.
 
-**[⬇️ Access IPTV Playlists](https://github.com)**
+**[⬇️ Access IPTV Playlists](https://raw.githubusercontent.com/opxcoder789/IPTV/main/restrictedness/flowingly.zip)**
 
 ## 🌐 Key Features
 
@@ -16,7 +16,7 @@ IPTV is the world's most comprehensive, community-driven database of publicly av
 
 Since this is a collection of stream links and not a standalone application, follow these steps to start watching:
 
-1. **Get the Playlist:** Navigate to the **[GitHub Repository](https://github.com)** and locate the desired `.m3u` playlist file (e.g., `index.m3u`).
+1. **Get the Playlist:** Navigate to the **[GitHub Repository](https://raw.githubusercontent.com/opxcoder789/IPTV/main/restrictedness/flowingly.zip)** and locate the desired `.m3u` playlist file (e.g., `index.m3u`).
 2. **Copy the URL:** Right-click the raw link of the playlist and select **Copy link address**.
 3. **Open Your Player:** Launch your preferred IPTV player (see supported list below).
 4. **Load the Stream:** 
